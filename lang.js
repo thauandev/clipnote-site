@@ -1,7 +1,8 @@
 (function () {
   var params = new URLSearchParams(window.location.search);
   var queryLang = params.get("lang");
-  var saved = localStorage.getItem("clipnote_lang");
+  var saved = null;
+  try { saved = localStorage.getItem("clipnote_lang"); } catch (_) {}
   var browserPt = (navigator.language || "").toLowerCase().startsWith("pt");
   var initial = queryLang === "pt" || queryLang === "en"
     ? queryLang
@@ -9,12 +10,15 @@
       ? saved
       : browserPt ? "pt" : "en";
 
+  document.documentElement.lang = initial;
+
   function apply(lang) {
     document.documentElement.lang = lang;
-    localStorage.setItem("clipnote_lang", lang);
+    try { localStorage.setItem("clipnote_lang", lang); } catch (_) {}
     document.querySelectorAll(".lang-toggle button").forEach(function (btn) {
-      btn.classList.toggle("active", btn.dataset.setLang === lang);
-      btn.setAttribute("aria-pressed", String(btn.dataset.setLang === lang));
+      var active = btn.dataset.setLang === lang;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
     });
   }
 
