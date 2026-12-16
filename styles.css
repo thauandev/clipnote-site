@@ -68,7 +68,7 @@ code {
   width: 100%;
   max-width: 880px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding-inline: 24px;
 }
 
 header {
@@ -372,7 +372,7 @@ html[lang="pt"] span[data-lang="pt"] {
 
 @media (max-width: 640px) {
   .wrap {
-    padding: 0 16px;
+    padding-inline: 16px;
   }
 
   .nav {
