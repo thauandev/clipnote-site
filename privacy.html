@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ClipNote</title>
+  <meta name="description" content="ClipNote privacy policy: zero data collection, 100% local storage on your Mac, optional in-memory clipboard history.">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <img src="icon.svg" alt="ClipNote icon">
+        <span>ClipNote</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html"><span data-lang="en">Home</span><span data-lang="pt">Início</span></a>
+        <a href="privacy.html" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="pt">Privacidade</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="pt">Suporte</span></a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="pt">PT</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <div data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective date:</strong> December 16, 2026</p>
+      <p>ClipNote does not collect, transmit, sell, or share any personal data. Everything you write stays on your Mac.</p>
+
+      <h2>1. Data Collection</h2>
+      <p>ClipNote collects <strong>no data</strong>. There are no user accounts, no analytics, no crash-reporting SDKs, no advertising identifiers, and no background network requests.</p>
+
+      <h2>2. Local Storage</h2>
+      <p>Your notes, tags, preferences, and Trash items are stored exclusively on your Mac inside the app’s local macOS App Sandbox container using SwiftData and UserDefaults. Notes remain on your device unless you explicitly export them as <code>.txt</code> or <code>.md</code> files.</p>
+
+      <h2>3. Optional Recent Copies (Clipboard)</h2>
+      <ul>
+        <li>Clipboard monitoring is <strong>off by default</strong> and only runs when you explicitly enable it.</li>
+        <li>It stores at most 5 plain-text items copied from other apps strictly in volatile memory (RAM). Items are never written to disk and are cleared when ClipNote quits.</li>
+        <li>ClipNote checks standard pasteboard privacy markers (<code>org.nspasteboard.ConcealedType</code> and <code>org.nspasteboard.TransientType</code>) to skip sensitive items when supported by the source app. Because not every app marks sensitive text, you can pause or clear the panel at any time.</li>
+      </ul>
+
+      <h2>4. Markdown &amp; External Content</h2>
+      <p>Live Markdown formatting runs completely offline on your Mac. Links are never opened automatically, HTML is never executed, and remote images are never loaded.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have questions about this policy, please visit our <a href="support.html">Support page</a> or open an issue on <a href="https://github.com/thauandev/clipnote-site/issues" rel="noopener">GitHub Issues</a>.</p>
+    </div>
+
+    <div data-lang="pt">
+      <h1>Política de Privacidade</h1>
+      <p><strong>Vigência:</strong> 16 de dezembro de 2026</p>
+      <p>O ClipNote não coleta, transmite, vende ou compartilha nenhum dado pessoal. Tudo o que você escreve permanece no seu Mac.</p>
+
+      <h2>1. Coleta de Dados</h2>
+      <p>O ClipNote <strong>não coleta dados</strong>. Não há contas de usuário, analytics, SDKs de telemetria, identificadores de publicidade nem requisições de rede em segundo plano.</p>
+
+      <h2>2. Armazenamento Local</h2>
+      <p>Suas notas, tags, preferências e itens na Lixeira ficam armazenados exclusivamente no seu Mac, dentro do contêiner local do App Sandbox do macOS (via SwiftData e UserDefaults). Nada sai do dispositivo, exceto quando você exporta manualmente arquivos <code>.txt</code> ou <code>.md</code>.</p>
+
+      <h2>3. Painel Opcional de Cópias Recentes (Clipboard)</h2>
+      <ul>
+        <li>O monitoramento do clipboard começa <strong>desligado por padrão</strong> e só funciona quando você o ativa explicitamente.</li>
+        <li>Guarda no máximo 5 textos puros copiados de outros aplicativos somente em memória volátil (RAM). Os itens nunca são gravados em disco e desaparecem ao encerrar o ClipNote.</li>
+        <li>O app respeita marcadores padrão de privacidade do pasteboard (<code>org.nspasteboard.ConcealedType</code> e <code>org.nspasteboard.TransientType</code>) para ignorar conteúdos sensíveis quando sinalizados pelo app de origem. Como nem todo aplicativo marca senhas corretamente, você pode pausar ou limpar o painel a qualquer momento.</li>
+      </ul>
+
+      <h2>4. Markdown e Conteúdo Externo</h2>
+      <p>A formatação Live Markdown roda 100% offline no seu Mac. Links nunca são abertos automaticamente, HTML não executa e imagens remotas não são carregadas.</p>
+
+      <h2>5. Contato</h2>
+      <p>Em caso de dúvidas sobre esta política, acesse a <a href="support.html?lang=pt">página de Suporte</a> ou abra um chamado no <a href="https://github.com/thauandev/clipnote-site/issues" rel="noopener">GitHub Issues</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 ClipNote</span>
+      <div class="footer-links">
+        <a href="index.html"><span data-lang="en">Home</span><span data-lang="pt">Início</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="pt">Suporte</span></a>
+        <a href="https://github.com/thauandev/clipnote-site/issues" rel="noopener">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
